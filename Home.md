@@ -14,7 +14,7 @@
 <p>Já no artigo [3] ele sugere um algoritmo para corrigir o contraste, saturação e brilho de cada pixel dependendo de quantos pixels vermelhos e verdes existem na imagem. O que gera um resultado bom para a correção das imagens mas ainda é algo rígido, pois para um daltônico a identificação das cores podem ter fatores externos que influenciam, como a distância do objeto e a textura que nesse caso não é levado em consideração.
 </p>
 
-<p>A solução feita pelo artigo[2] é utilizar-se de deep learning para que com uma imagem de entrada a rede gere duas imagens, para que
+<p>A solução feita pelo artigo[2] é utilizar-se de deep learning para que com uma imagem de entrada a rede gere uma imagem binocular, para que possa ser construído um óculos que simule essa correção que a rede encontrou.
 </p>
 
 
