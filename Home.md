@@ -32,6 +32,6 @@ um ramo de aprendizado de máquina baseado em um conjunto de algoritmos que tent
 5. https://github.com/hardikvasa/google-images-download
 6. https://github.com/joergdietrich/daltonize/blob/master/daltonize.py
 7. http://www.daltonize.org/
-
+8. https://drive.google.com/drive/u/0/folders/1gPUpmndPtAy1_1VcyAehjH1fOIAsNCcl
 
 
