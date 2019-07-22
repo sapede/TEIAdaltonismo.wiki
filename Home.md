@@ -21,7 +21,7 @@
 <p>Foi utilizado o algoritmo em python do google-images-download[5] para baixar imagens aleatórias do google com os seguintes temas: arco iris, cidade, escala de cores, paisagem e objetos. Com o objeto de utilizar imagens com muita variação de cores.</p>
 
 <p>Com as imagens baixadas utilizou-se do algoritmo daltonize[6] o qual foi baseado no algoritmo do site oficial[7] que possibilita corrigir uma imagem para os 3 tipos de daltonismo(Protanopia, Deuteranopia, 
- Tritanopia) gerando então uma nova imagem com as cores de cada pixel alterada para uma cor que a pessoa possa identificar os elementos em tela.</p>
+ Tritanopia) gerando então uma nova imagem com as cores de cada pixel alterada para uma cor que a pessoa possa identificar os elementos em tela. Esse script escrito em python tem como objetivo</p>
 <p>Imagem Original</p>
 
 ![Imagem Original](https://i.imgur.com/6aVPzMB.png)
