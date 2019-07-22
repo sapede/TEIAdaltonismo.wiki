@@ -25,7 +25,7 @@
 ![Imagem Original](https://imgur.com/a/IlajpwY)
 ![Imagem corrigida Deuteranopia](https://imgur.com/a/Xeg4cea)
 ![Imagem corrigida Protanopia](https://imgur.com/a/ctCqQKG)
-![Imagem corrigida Tritanopia](https://imgur.com/a/GVmWysL)
+![Imagem corrigida Tritanopia](https://i.imgur.com/CshRswC.png)
 ### Referências Bibliográficas:
 
 1. Deep Visual Sharing with Colorblind (2019) https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8676282
