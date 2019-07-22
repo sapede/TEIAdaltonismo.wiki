@@ -18,7 +18,7 @@
 <p>O artigo "Deep Learging"[4] traz um panorama geral do que é deep learning e de seus benefícios junto com uma visão técnica. Os métodos de Deep Learning são baseados em um conjunto de algoritmos métodos de aprendizado de máquina que tentam modelar abstrações de alto nível de dados usando um grafo profundo com várias camadas de processamento, compostas de várias transformações lineares e não lineares.</p>
 
 ### Obtenção dos Dados
-<p>Foi utilizado o algoritmo em python do google-images-download[5] para baixar imagens aleatórias do google com os seguintes temas: arco iris, cidade, escala de cores, paisagem e objetos.</p>
+<p>Foi utilizado o algoritmo em python do google-images-download[5] para baixar imagens aleatórias do google com os seguintes temas: arco iris, cidade, escala de cores, paisagem e objetos. Com o objeto de utilizar imagens com muita variação de cores.</p>
 
 <p>Com as imagens baixadas utilizou-se do algoritmo daltonize[6] o qual foi baseado no algoritmo do site oficial[7] que possibilita corrigir uma imagem para os 3 tipos de daltonismo(Protanopia, Deuteranopia, 
  Tritanopia) gerando então uma nova imagem com as cores de cada pixel alterada para uma cor que a pessoa possa identificar os elementos em tela.</p>
