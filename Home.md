@@ -32,6 +32,6 @@
 5. https://github.com/hardikvasa/google-images-download
 6. https://github.com/joergdietrich/daltonize/blob/master/daltonize.py
 7. http://www.daltonize.org/
-8. https://drive.google.com/drive/u/0/folders/1gPUpmndPtAy1_1VcyAehjH1fOIAsNCcl
+8. https://drive.google.com/open?id=1gPUpmndPtAy1_1VcyAehjH1fOIAsNCcl
 
 
