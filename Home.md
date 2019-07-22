@@ -21,11 +21,12 @@
 
 <p>Com as imagens baixadas utilizou-se do algoritmo daltonize[6] o qual foi baseado no algoritmo do site oficial[7] que possibilita corrigir uma imagem para os 3 tipos de daltonismo(Protanopia, Deuteranopia, 
  Tritanopia) gerando então uma nova imagem com as cores de cada pixel alterada para uma cor que a pessoa possa identificar os elementos em tela.</p>
-
+###Imagem Original
 ![Imagem Original](https://i.imgur.com/6aVPzMB.png)
 ![Imagem corrigida Deuteranopia](https://i.imgur.com/FVgi48u.png)
 ![Imagem corrigida Protanopia](https://i.imgur.com/kMKl4I0.png)
 ![Imagem corrigida Tritanopia](https://i.imgur.com/CshRswC.png)
+
 ### Referências Bibliográficas:
 
 1. Deep Visual Sharing with Colorblind (2019) https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8676282
