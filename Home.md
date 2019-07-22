@@ -16,6 +16,11 @@
 
 <p>A solução feita pelo artigo "Deep Visual Sharing with Colorblind"[1] é utilizar-se de deep learning para que com uma imagem de entrada a rede gere uma imagem binocular, para que possa ser construído um óculos que simule essa correção que a rede encontrou.
 </p>
+<p>O artigo "Deep Learging"[4] traz um panorama geral do que é deep learning e de seus benefícios junto com uma visão técnica. Os métodos de Deep Learning são métodos de aprendizado de máquina com múltiplos níveis de representação, obtidos pela composição de módulos simples, mas não lineares, que transformam a representação em um nível (começando com a entrada bruta) em uma representação em um nível um pouco mais abstrato. 
+um ramo de aprendizado de máquina baseado em um conjunto de algoritmos que tentam modelar abstrações de alto nível de dados usando um grafo profundo com várias camadas de processamento, compostas de várias transformações lineares e não lineares.
+</p>
+<p>Foi utilizado o algoritmo em python do google-images-download[5] para baixar imagens aleatórias do google com os seguintes temas: arco iris, cidade, escala de cores, paisagem e objetos.</p>
+<p>Com as imagens baixadas utilizou-se do algoritmo daltonize[6] o qual foi baseado no algoritmo do site oficial[7] que possibilita corrigir uma imagem para os 3 tipos de daltonismo(Protanopia,Deuteranopia, Tritanopia) gerando então uma imagem com as cores de cada pixel alterada para uma cor que a pessoa possa identificar os elementos.</p>
 
 
 ### Referências Bibliográficas:
@@ -23,6 +28,10 @@
 1. Deep Visual Sharing with Colorblind (2019) https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8676282
 2. Traffic light detection for colorblind individuals (2017) https://ieeexplore.ieee.org/abstract/document/8257737
 3. Efficient Edge-Services for Colorblind Users (2006) http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.76.3771&rep=rep1&type=pdf
-4. https://github.com/joergdietrich/daltonize/blob/master/daltonize.py
+4. Deep Learging (2015) https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf
+5. https://github.com/hardikvasa/google-images-download
+6. https://github.com/joergdietrich/daltonize/blob/master/daltonize.py
+7. http://www.daltonize.org/
+
 
 
