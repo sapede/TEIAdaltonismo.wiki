@@ -13,14 +13,14 @@
 
 <p>Já no artigo "Efficient Edge-Services for Colorblind Users"[3] ele sugere um algoritmo para corrigir o contraste, saturação e brilho de cada pixel dependendo de quantos pixels vermelhos e verdes existem na imagem. O que gera um resultado bom para a correção das imagens mas ainda é algo rígido, pois para um daltônico a identificação das cores podem ter fatores externos que influenciam, como a distância do objeto e a textura que nesse caso não é levado em consideração.
 </p>
-
 <p>A solução feita pelo artigo "Deep Visual Sharing with Colorblind"[1] é utilizar-se de deep learning para que com uma imagem de entrada a rede gere uma imagem binocular, para que possa ser construído um óculos que simule essa correção que a rede encontrou.
 </p>
-<p>O artigo "Deep Learging"[4] traz um panorama geral do que é deep learning e de seus benefícios junto com uma visão técnica. Os métodos de Deep Learning são métodos de aprendizado de máquina com múltiplos níveis de representação, obtidos pela composição de módulos simples, mas não lineares, que transformam a representação em um nível (começando com a entrada bruta) em uma representação em um nível um pouco mais abstrato. 
-um ramo de aprendizado de máquina baseado em um conjunto de algoritmos que tentam modelar abstrações de alto nível de dados usando um grafo profundo com várias camadas de processamento, compostas de várias transformações lineares e não lineares.
-</p>
+<p>O artigo "Deep Learging"[4] traz um panorama geral do que é deep learning e de seus benefícios junto com uma visão técnica. Os métodos de Deep Learning são baseados em um conjunto de algoritmos métodos de aprendizado de máquina que tentam modelar abstrações de alto nível de dados usando um grafo profundo com várias camadas de processamento, compostas de várias transformações lineares e não lineares.</p>
+
 <p>Foi utilizado o algoritmo em python do google-images-download[5] para baixar imagens aleatórias do google com os seguintes temas: arco iris, cidade, escala de cores, paisagem e objetos.</p>
-<p>Com as imagens baixadas utilizou-se do algoritmo daltonize[6] o qual foi baseado no algoritmo do site oficial[7] que possibilita corrigir uma imagem para os 3 tipos de daltonismo(Protanopia,Deuteranopia, Tritanopia) gerando então uma imagem com as cores de cada pixel alterada para uma cor que a pessoa possa identificar os elementos.</p>
+
+<p>Com as imagens baixadas utilizou-se do algoritmo daltonize[6] o qual foi baseado no algoritmo do site oficial[7] que possibilita corrigir uma imagem para os 3 tipos de daltonismo(Protanopia, Deuteranopia, 
+ Tritanopia) gerando então uma nova imagem com as cores de cada pixel alterada para uma cor que a pessoa possa identificar os elementos em tela.</p>
 
 
 ### Referências Bibliográficas:
