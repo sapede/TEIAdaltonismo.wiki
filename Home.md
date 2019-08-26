@@ -22,6 +22,14 @@
 
 <p>Com as imagens baixadas utilizou-se do algoritmo daltonize[6] o qual foi baseado no algoritmo do site oficial[7] que possibilita corrigir uma imagem para os 3 tipos de daltonismo(Protanopia, Deuteranopia, 
  Tritanopia) gerando então uma nova imagem com as cores de cada pixel alterada para uma cor que a pessoa possa identificar os elementos em tela. Esse script escrito em python tem como objetivo realizar algumas convoluções com Kernel fixos que possibilitam a correção da imagem.</p>
+
+
+###Modelagem da rede
+<p>Para esses dados foi criado primeiramente uma rede com uma camada convolucional com entrada de (300,300,3) e 32 filtros, uma camada Flatten, mais uma densa com 270000 neurôrios e como camada de saída foi adicionada um Reshape para converter o vetor de 270000 posições em uma imagem de (300,300,3). Porém esse modelo inicial tornou-se inviavél visto o número de parâmentros a se calcular, na casa de bilhões, utilizando então mais de 25GB de memória RAM.</p>
+
+<p>Com a inviabilidade desse model, foi criado um novo com as entradas e saídas alteradas para (32,32,3), possibilitanto então o trinamento da rede, já que os parâmentros a serem calculados abaixam para aproximadamente 90 milhões.</p>
+
+
 <p>Imagem Original</p>
 
 ![Imagem Original](https://i.imgur.com/6aVPzMB.png)
