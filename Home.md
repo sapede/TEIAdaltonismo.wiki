@@ -42,11 +42,19 @@
 ![Imagem corrigida Tritanopia](https://i.imgur.com/CshRswC.png)
 
 
+### Métodologia
+<p>Para esse projeto foi utilizado o framework Keras, o qual é um módulo do TensorFlow, essa aplicação é aplamente utilizada para criação de redes deep learning pela sua simplicidade de fazer um modelo do zero, ou até mesmo utilizar-se de transfer learning.</p>
+
 ### Modelagem da rede
-<p>Para esses dados foi criado primeiramente uma rede com uma camada convolucional com entrada de (300,300,3) e 32 filtros, uma camada Flatten, mais uma densa com 270000 neurôrios e como camada de saída foi adicionada um Reshape para converter o vetor de 270000 posições em uma imagem de (300,300,3). Porém esse modelo inicial tornou-se inviavél visto o número de parâmentros a se calcular, na casa de bilhões, utilizando então mais de 25GB de memória RAM.</p>
+<p>Para esses dados foi criado primeiramente uma rede(modelo 1) com uma camada convolucional com entrada de (300,300,3) e 32 filtros, uma camada Flatten, mais uma densa com 270000 neurôrios e como camada de saída foi adicionada um Reshape para converter o vetor de 270000 posições em uma imagem de (300,300,3). Porém esse modelo inicial tornou-se inviavél visto o número de parâmentros a se calcular, na casa de bilhões, utilizando então mais de 25GB de memória RAM.</p>
 
-<p>Com a inviabilidade desse model, foi criado um novo com as entradas e saídas alteradas para (32,32,3), possibilitanto então o trinamento da rede, já que os parâmentros a serem calculados abaixam para aproximadamente 90 milhões.</p>
+<p>Com a inviabilidade desse model, foi criado um novo(modelo 2) com as entradas e saídas alteradas para (50,50,3), possibilitanto então o trinamento da rede, já que os parâmentros a serem calculados abaixam para aproximadamente 90 milhões. Para utlizar esse modelo e treina-lo, foi realizado data augmentation e redimensionamento, após isso havia 1000 amostras. Com isso iniciou-se o treinamento da rede, algum tempo depois a rede estava com overfitting, devido a baixa quantidade de dados, e a pequena variadade de imagens.</p>
 
+<p>A estratégia utilizada para corrigir isso foi utilizar uma base de dados que o próprio framework do Keras dispolibiliza, o dataset cifar100 e cifar10 , os quais cada um possuí 50000 imagens para treino e 10000 para test. Mas para utilizar essas figuras foi necessário alterar as entradas e saídas do modelo(modelo 3) para (32,32,3). Após isso inicio-se o treinamento com as duas base de dados. A imagem resultante da rede corrigia as cores com uma precição muito aceitavél, porém a imagem estava sendo gerada com muito ruído.</p>
+
+<p>Em comparação com esse primeiro modelo, foi criado um segundo(modelo 4) utilizando transfer learning, no caso a rede dispolivél no Keras, a resnet. Mas como o esperado de múltiplas convoluções muita informação era perdida, gerando então uma imagem completamente diferente do esperado, sem informação alguma.</p>
+
+<p>Outra tentativa feita com o intuito de melhorar os resultados foi utilizar do modelo 3 como entrada de uma segunda copia do mesmo modelo, treinando então somente a copia. Entretando a precição diminuiu bastante, portanto a rede que obteve os melhores resultado foi o modelo 3.</p>
 
 
 
